@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\views\\customersubscription\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\views\\customersubscription\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\controllers\\customersubscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\controllers\\customersubscriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\models\\customersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\models\\customersubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\views\\customersubscription\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\views\\customersubscription\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\views\\customersubscription\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\views\\customersubscription\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\views\\customersubscription\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\views\\customersubscription\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\Migrations\\20250926113842_AddCustomerSubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSubscriptionApp\\Data\\Migrations\\20250926113842_AddCustomerSubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\Migrations\\20250926113321_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CustomerSubscriptionApp\\Data\\Migrations\\20250926113321_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\models\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\models\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\models\\updatecountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\models\\updatecountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|c:\\users\\dell\\source\\repos\\visual studio2022\\customersubscriptionapp\\customersubscriptionapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DE7364F-9319-4DCD-BE3A-9ADD851BCF58}|CustomerSubscriptionApp\\CustomerSubscriptionApp.csproj|solutionrelative:customersubscriptionapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerSubscription.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\CustomerSubscription.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Models\\CustomerSubscription.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\CustomerSubscription.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Models\\CustomerSubscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:29:40.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T10:56:54.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Index.cshtml",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Index.cshtml",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T10:59:34.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA5wBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:48:33.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerSubscriptionController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Controllers\\CustomerSubscriptionController.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Controllers\\CustomerSubscriptionController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Controllers\\CustomerSubscriptionController.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Controllers\\CustomerSubscriptionController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAuwDsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:54:50.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250926113842_AddCustomerSubscription.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\Migrations\\20250926113842_AddCustomerSubscription.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Data\\Migrations\\20250926113842_AddCustomerSubscription.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\Migrations\\20250926113842_AddCustomerSubscription.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Data\\Migrations\\20250926113842_AddCustomerSubscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:38:43.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Create.cshtml",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Create.cshtml",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Create.cshtml",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T11:40:47.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Delete.cshtml",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Delete.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T11:48:18.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\CustomerSubscription\\Edit.cshtml",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Views\\CustomerSubscription\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T11:46:06.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Program.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:34:00.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T10:57:52.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:31:55.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250926113321_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\Migrations\\20250926113321_Initial.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Data\\Migrations\\20250926113321_Initial.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Data\\Migrations\\20250926113321_Initial.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Data\\Migrations\\20250926113321_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:33:22.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\appsettings.json",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\appsettings.json",
+              "RelativeToolTip": "CustomerSubscriptionApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T10:26:52.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Models\\ResetPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Models\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:03:38.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:59:56.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateCountDto.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\UpdateCountDto.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Models\\UpdateCountDto.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\UpdateCountDto.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Models\\UpdateCountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:52:11.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:50:37.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CustomerSubscriptionApp\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\visual studio2022\\CustomerSubscriptionApp\\CustomerSubscriptionApp\\Models\\User.cs",
+              "RelativeToolTip": "CustomerSubscriptionApp\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:29:13.698Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

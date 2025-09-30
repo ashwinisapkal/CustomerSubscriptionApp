@@ -1,0 +1,16 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model CustomerSubscriptionApp.Models.LoginViewModel
+<h2>Login</h2>
+<form asp-action="Login" method="post">
+    <input asp-for="UserName" class="form-control" placeholder="User Name" />
+    <input asp-for="Password" type="password" class="form-control" placeholder="Password" />
+    <input asp-for="RememberMe" type="checkbox" /> Remember Me
+    <button type="submit" class="btn btn-primary">Login</button>
+</form>
+<a asp-action="ResetPassword">Forgot Password?</a>
+

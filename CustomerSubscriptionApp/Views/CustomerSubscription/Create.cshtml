@@ -1,0 +1,48 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+@model CustomerSubscriptionApp.Models.CustomerSubscription
+
+<h2>Add New Customer Subscription</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Customer ID</label>
+        <input asp-for="CustomerId" />
+        <span asp-validation-for="CustomerId"></span>
+    </div>
+    <div>
+        <label>Customer Name</label>
+        <input asp-for="CustomerName" />
+        <span asp-validation-for="CustomerName"></span>
+    </div>
+    <div>
+        <label>Subscription Name</label>
+        <input asp-for="SubscriptionName" />
+        <span asp-validation-for="SubscriptionName"></span>
+    </div>
+    <div>
+        <label>Subscription Count</label>
+        <input asp-for="SubscriptionCount" type="number" />
+        <span asp-validation-for="SubscriptionCount"></span>
+    </div>
+    <div>
+        <label>Start Date</label>
+        <input asp-for="StartDate" type="date" />
+        <span asp-validation-for="StartDate"></span>
+    </div>
+    <div>
+        <label>End Date</label>
+        <input asp-for="EndDate" type="date" />
+        <span asp-validation-for="EndDate"></span>
+    </div>
+    <div>
+        <label>Active</label>
+        <input asp-for="IsActive" type="checkbox" />
+    </div>
+    <button type="submit">Add</button>
+</form>
